@@ -1,0 +1,15 @@
+:root{
+  --canvas:#F6F5F0; --surface:#FFFFFF; --surface-2:#ECEAE2; --ink:#121619; --ink-2:#4B5560;
+  --line:color-mix(in srgb, var(--ink) 14%, transparent); --amber:#B45309; --amber-strong:#D97706; --teal:#0F766E;
+  --font-sans-fa:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;
+  --font-sans-en:"Plus Jakarta Sans",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+[data-theme="dark"]{
+  --canvas:#0B0E11; --surface:#12161A; --surface-2:#1A2026; --ink:#EEF2F4; --ink-2:#A7B2BA;
+  --line:color-mix(in srgb, var(--ink) 16%, transparent); --amber:#F59E0B; --amber-strong:#FBBF24; --teal:#2DD4BF;
+}
+html[lang="fa"]{--font-sans:var(--font-sans-fa)} html[lang="en"]{--font-sans:var(--font-sans-en)}
+html{background:var(--canvas);color:var(--ink)} body{font-family:var(--font-sans);background:var(--canvas);color:var(--ink)}
+.tnum{font-variant-numeric:tabular-nums; font-family:var(--font-mono)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

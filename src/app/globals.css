@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/600.css";
+@import "../styles/tokens.css";
+@theme inline {
+  --color-canvas: var(--canvas); --color-surface: var(--surface); --color-surface2: var(--surface-2);
+  --color-ink: var(--ink); --color-ink2: var(--ink-2); --color-line: var(--line);
+  --color-amber-brand: var(--amber); --color-amber-strong: var(--amber-strong); --color-teal-brand: var(--teal);
+  --font-sans: var(--font-sans); --font-mono: var(--font-mono);
+}
+::selection{background:var(--amber);color:#fff}
